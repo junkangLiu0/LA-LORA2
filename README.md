@@ -4,14 +4,6 @@
 # Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models
 恭喜《Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models》被 ICLR 2026 接收！这个方向把 LoRA、大模型联邦学习和隐私保护结合起来，选题很有价值，也很符合当前大模型高效微调与隐私计算的发展趋势。
 
-* 有代码问题+vx15653218567 马上回复！帮忙引用论文一下就行！
-
-* 一张4090或者两张2080ti即可训练！！发顶会！！代码问题或者讨论+vx 15653218567
-
-* 我的其他论文也都是这一套代码配置，均可复现！差分隐私，联邦泛化，联邦大模型，联邦优化，联邦大模型微调lora。。。。
-
-* 个人主页：https://junkangliu0.github.io/
-
 
 
 # LA-LORA：面向隐私保护联邦学习的 LoRA 微调代码
